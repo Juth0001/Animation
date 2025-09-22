@@ -1,0 +1,53 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="robots" content="noindex">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/teknik.css">
+    <title>teknik</title>
+</head>
+<body>
+    <header>
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="spil.html">Spil</a>
+          <a href="assets.html">Assets</a>
+          <a href="grafik.html">Grafik</a>
+          <a href="teknik.html">Teknik</a>
+        </nav>
+      </header>
+      <main>
+        
+          <h1>Diagram over spil</h1>
+          <section class="grid_2-1"></section>
+          <div class="billede"><img src="img/diagram.webp" alt="billede af diagram"></div>
+          <div class="tekst">
+            <h4>Forklaring af Diagram</h4>
+          <p>
+            Når vi kommer ind på startskærmen, kan vi klikke på start knappen.
+            denne startknap aktiverer at alle andre skærme end spil-skærmen bliver gemt og spillet nu går igang.
+            man starter med 3 liv og 60 sekunder på timeren.
+
+            når der klikkes på start bliver eventlisteneren aktiveret og elementerne falder.
+            klikkes der på en af de gode elementer (frugter) aktiveres en lydeffekt, UI bliver opdateret med tilføjelse af point, faldet stopper og elementet forsvinder.
+            når den animation er slut bliver der tvunget et reflow, og elementerne falder igen ned fra toppen af skærmen.
+
+            klikkes der på et dårlig element (græn eller orm) aktiveres der en anden lydeffekt, UI bliver opdateret med at tage et liv væk, faldet stopper også for disse elementer og de forsvinder.
+            når den animation er slut bliver der tvunget et reflow, og elementerne falder igen ned fra toppen af skærmen.
+
+            når de 60 sekunder er går;
+            hvis man har mere end 6 point og stadig liv tilbage, så vises level complete skærmen, og man har dermed vundet.
+            hvis man har mindre end 6 point, så vises game over skærmen, og man her dermed tabt.
+
+            hvsi de 60 sekunder ikke er gået, men man har klikket på et dårligt element 3 gange, og dermed ikke har flere liv tilbage, så vises game over skærmen også, og har dermed tabt.
+
+            derefter kan man vælge at afslutte spillet, eller spille igen, ved at trykke på et af de knapper.
+          </p></div>
+       
+      </section>
+      <section class="link">
+      <a href="fruitfall.drawio.png">diagram over spil</a>
+      </section>
+      </main>
+</body>
+</html>

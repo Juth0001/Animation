@@ -1,0 +1,99 @@
+@media (max-width: 768px){
+main,
+header,
+footer {
+    margin: 5em;
+    max-width: 100%;
+    align-items: center;
+}
+
+nav{
+    list-style-type: none;
+                    justify-content: space-evenly;
+                    flex-basis: 60%;
+                    align-items: center;
+}
+main{
+    h1, h4, p{
+        display: flex;
+                justify-content: space-evenly;
+                max-width: 100%;
+    }
+    section.grid_2-1{
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-row: 1;
+        flex-basis: 60%;
+        
+
+        .billede{
+            grid-column: 1/2;
+            grid-row: 2/3;
+            margin: 1em;
+        padding: 1em;
+        
+        }
+        .tekst{
+            grid-column: 2/3;
+            grid-row: 1/2;
+            margin: 1em;
+        padding: 1em;
+        
+        }
+    }
+    section{
+        display: flex;
+                justify-content: space-evenly;
+                max-width: 100%;
+    }
+
+}
+}
+@media (min-width: 769px){
+main,
+header,
+footer {
+    margin: 1em;
+    max-width: 100%;
+    align-items: center;
+    
+}
+
+nav{
+    list-style-type: none;
+                    justify-content: space-evenly;
+                    flex-basis: 60%;
+                    align-items: center;
+}
+main{
+    
+    h1{
+        display: flex;
+                justify-content: space-evenly;
+                max-width: 100%;}
+    
+    section.grid_2-1{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-row: 1;
+        flex-basis: 100%;
+
+        .billede{
+            grid-column: 1/2;
+            grid-row: 1/2;
+
+        }
+        .tekst{
+            grid-column: 2/3;
+            grid-row: 1/2;
+        }
+        }
+        
+    section.link{
+        display: flex;
+                justify-content: space-evenly;
+                max-width: 100%;
+    }
+
+}
+}

@@ -1,0 +1,96 @@
+<html lang="en"></html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>index</title>
+    <link rel="stylesheet" href="css/animationer.css"/>
+    <link rel="stylesheet" href="css/layout.css"/>
+    <link rel="stylesheet" href="css/spil.css"/>
+
+</head>
+<body>
+    <header>
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="spil.html">Spil</a>
+          <a href="assets.html">Assets</a>
+          <a href="grafik.html">Grafik</a>
+          <a href="teknik.html">Teknik</a>
+        </nav>
+      </header>
+
+      <main>
+
+        <div id="screen">
+
+            <div id="game">
+                <div id="game_background"></div>
+                <div id="game_elements">
+
+                    <div id="mute"></div>
+
+                    <div id="frugt1_container">
+                        <div id="frugt1_sprite"></div>
+                    </div>
+                    <div id="frugt2_container">
+                        <div id="frugt2_sprite"></div>
+                    </div>
+                    <div id="frugt3_container">
+                        <div id="frugt3_sprite"></div>
+                    </div>
+                    <div id="græn_container">
+                        <div id="græn_sprite"></div>
+                    </div>
+                  
+                    <div id="orm_2_container">
+                        <div id="orm_2_sprite"></div>
+                    </div>
+
+                    <div id="mellemgrund"></div>
+
+                </div>
+
+                <div id="game_foreground"></div>
+                
+                <div id="game_ui">
+                    <div id="score_board">
+                        <p id="score"></p>
+                    </div>
+                    <div id="energy_board">
+                        <p id="energy1"></p> 
+                        <p id="energy2"></p> 
+                        <p id="energy3"></p> 
+                    </div>
+                    <div id="time_board">
+                        <div id="time"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="start" class="hide">
+                <div id="start_btn"></div>
+            </div>
+
+            <div id="game_over" class="hide">
+                <div id="play-again-1_btn"></div>
+            </div>
+            <div id="level_complete" class="hide">
+                <div id="play-again-2_btn"></div>
+            </div>
+
+            <!--*************SOUND**************-->
+            <audio src="sounds/Græn.mp3.m4a" id="snd1"></audio>
+        <audio src="sounds/Frugtlyd.mp3.m4a" id="snd2"></audio>
+        <audio src="sounds/Taber.mp3.m4a" id="snd3"></audio>
+        <audio src="sounds/Levelcomplete.mp3.m4a" id="snd4"></audio>
+        <audio src="sounds/Baggrundslyd.mp3.m4a" id="snd5"></audio>
+        </div>
+      </main>
+
+      <footer>Julie's Spil</footer>
+      <script src="js/script.js"></script>
+
+      
+</body>
+</html>

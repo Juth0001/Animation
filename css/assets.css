@@ -1,0 +1,94 @@
+main,
+header,
+footer {
+    margin: 5em;
+    max-width: 100%;
+    align-items: center;
+}
+
+nav{
+    list-style-type: none;
+                    justify-content: space-evenly;
+                    flex-basis: 60%;
+                    align-items: center;
+}
+main{
+    h1{
+        display: flex;
+                justify-content: space-evenly;
+                max-width: 100%;
+    }
+    .Skærme{
+        margin: 12m;
+        padding: 1em;
+        h3, p{
+            display: flex;
+                justify-content: space-evenly;
+                
+        }
+        div.grid_1{
+            display: flex;
+                justify-content: space-evenly;
+        }
+    }
+    .Elementer{
+        margin: 12m;
+        padding: 1em;
+        h3, p{
+            display: flex;
+                justify-content: space-evenly;
+                
+        }
+        div.grid_2{
+            display: flex;
+                justify-content: space-evenly;
+        }
+        div.grid_3{
+            display: flex;
+                justify-content: space-evenly;
+        }
+    }
+    .UI_elementer{
+        margin: 12m;
+        padding: 1em;
+        h3, p{
+            display: flex;
+                justify-content: space-evenly;
+                
+        }
+        div.grid_4{
+            display: flex;
+                justify-content: space-evenly;
+        }
+        
+    }
+    .knapper{
+        margin: 12m;
+        padding: 1em;
+        h3, p{
+            display: flex;
+                justify-content: space-evenly;
+                
+        }
+        div.grid_5{
+            display: flex;
+                justify-content: space-evenly;
+        }
+        
+    }
+    .spil_skærm{
+        margin: 12m;
+        padding: 1em;
+        h3, p{
+            display: flex;
+                justify-content: space-evenly;
+                
+        }
+        div.grid_6{
+            display: flex;
+                justify-content: space-evenly;
+        }
+        
+    }
+    
+}
